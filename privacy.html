@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade · Open Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav class="lang"><a href="index.html">Open Explorer</a> · <a href="#en">English</a></nav>
+
+  <header>
+    <h1>Política de Privacidade</h1>
+    <p class="muted">Atualizada em 26 de novembro de 2026.</p>
+  </header>
+
+  <p>O Open Explorer é um programa que roda no seu computador. Ele não tem servidores próprios, não cria contas de usuário e não envia nenhum dado seu para quem o desenvolve.</p>
+
+  <h2>Dados das suas contas na nuvem</h2>
+  <p>Quando você conecta uma conta (Google Drive, OneDrive, Dropbox, MEGA, Backblaze B2, Telegram ou um servidor), o Open Explorer fala direto com esse serviço, a partir do seu computador. Ele lê e altera arquivos só quando você pede: para mostrar uma pasta, abrir, enviar, baixar, copiar, mover, renomear, compartilhar ou excluir.</p>
+
+  <h3>Google Drive</h3>
+  <ul>
+    <li><strong>O que é pedido:</strong> acesso ao seu Google Drive (<code>https://www.googleapis.com/auth/drive</code>), para mostrar e gerenciar os seus arquivos e pastas, e o nome e o e-mail da conta, para mostrar qual conta está conectada.</li>
+    <li><strong>Como é usado:</strong> só para as ações que você faz no app, no seu computador. Os dados não são vendidos, não são usados para publicidade e não são enviados para terceiros nem para quem desenvolve o Open Explorer.</li>
+    <li>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</li>
+  </ul>
+
+  <h2>O que fica guardado no seu computador</h2>
+  <ul>
+    <li><strong>Acesso às contas:</strong> o token de login de cada conta fica no cofre de credenciais do sistema (Gerenciador de Credenciais do Windows, Keychain no macOS, Secret Service no Linux). Ele não é gravado em arquivo comum.</li>
+    <li><strong>Configurações e lista de contas:</strong> o e-mail e o nome de cada conta conectada, e as suas preferências, em <code>%APPDATA%\OpenExplorer</code>.</li>
+    <li><strong>Cache e registro:</strong> as últimas listagens de pastas (nomes, tamanhos e datas), para abrir mais rápido, e um registro de erros, em <code>%LOCALAPPDATA%\OpenExplorer</code>.</li>
+  </ul>
+  <p>Nada disso sai do seu computador.</p>
+
+  <h2>Atualizações</h2>
+  <p>Uma vez por dia, o Open Explorer consulta a página de versões do projeto no GitHub para saber se há uma versão nova. Essa consulta não envia dados seus; o GitHub recebe apenas o que qualquer acesso a um site recebe, como o endereço IP.</p>
+
+  <h2>Como remover o acesso e os dados</h2>
+  <ul>
+    <li><strong>Remover uma conta no app</strong> apaga o token dela do cofre de credenciais e a tira da lista.</li>
+    <li><strong>Revogar o acesso no Google</strong> a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Apagar tudo do computador:</strong> desinstale o Open Explorer e apague as pastas <code>%APPDATA%\OpenExplorer</code> e <code>%LOCALAPPDATA%\OpenExplorer</code>.</li>
+  </ul>
+
+  <h2>Contato</h2>
+  <p>Dúvidas sobre esta política: <a href="mailto:eliatan1122@gmail.com">eliatan1122@gmail.com</a>.</p>
+
+  <section id="en" lang="en">
+    <h1 style="margin-top: 64px">Privacy Policy</h1>
+    <p class="muted">Last updated November 26, 2026.</p>
+
+    <p>Open Explorer is a program that runs on your computer. It has no servers of its own, creates no user accounts and sends none of your data to its developer.</p>
+
+    <h2>Your cloud accounts' data</h2>
+    <p>When you connect an account (Google Drive, OneDrive, Dropbox, MEGA, Backblaze B2, Telegram or a server), Open Explorer talks to that service directly, from your computer. It reads and changes files only when you ask it to: to show a folder, open, upload, download, copy, move, rename, share or delete.</p>
+
+    <h3>Google Drive</h3>
+    <ul>
+      <li><strong>What is requested:</strong> access to your Google Drive (<code>https://www.googleapis.com/auth/drive</code>), to show and manage your files and folders, and the account's name and e-mail, to show which account is connected.</li>
+      <li><strong>How it is used:</strong> only for the actions you take in the app, on your computer. The data is not sold, not used for advertising, and not sent to third parties or to Open Explorer's developer.</li>
+      <li>Open Explorer's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    </ul>
+
+    <h2>What is kept on your computer</h2>
+    <ul>
+      <li><strong>Account access:</strong> each account's sign-in token is kept in the system's credential store (Windows Credential Manager, the macOS Keychain, the Linux Secret Service), not in a plain file.</li>
+      <li><strong>Settings and the list of accounts:</strong> each connected account's e-mail and name, and your preferences, in <code>%APPDATA%\OpenExplorer</code>.</li>
+      <li><strong>Cache and log:</strong> the last listings of folders (names, sizes and dates), to open them faster, and an error log, in <code>%LOCALAPPDATA%\OpenExplorer</code>.</li>
+    </ul>
+    <p>None of it leaves your computer.</p>
+
+    <h2>Updates</h2>
+    <p>Once a day, Open Explorer checks the project's releases page on GitHub for a new version. The check sends none of your data; GitHub receives only what any visit to a website does, such as the IP address.</p>
+
+    <h2>Removing access and data</h2>
+    <ul>
+      <li><strong>Removing an account in the app</strong> deletes its token from the credential store and takes it off the list.</li>
+      <li><strong>Revoke access in Google</strong> at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li><strong>Remove everything from the computer:</strong> uninstall Open Explorer and delete the folders <code>%APPDATA%\OpenExplorer</code> and <code>%LOCALAPPDATA%\OpenExplorer</code>.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:eliatan1122@gmail.com">eliatan1122@gmail.com</a>.</p>
+  </section>
+
+  <footer>Open Explorer · <a href="index.html">Página inicial / Home</a></footer>
+</main>
+</body>
+</html>
